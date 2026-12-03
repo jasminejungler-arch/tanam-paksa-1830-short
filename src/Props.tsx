@@ -708,14 +708,14 @@ export const Icon: React.FC<{ icon: PropIcon; frame: number }> = ({ icon, frame 
           {/* Crimson-gold antique book cover */}
           <rect x={-42} y={-104} width={78} height={102} rx={6} fill="#8c1c22" />
           <rect x={-42} y={-104} width={15} height={102} rx={4} fill="#591014" />
-          <rect x={-20} y={-90} width={48} height={74} fill="none" stroke="#f0c040" strokeWidth={2.5} />
-          <text x={4} y={-62} textAnchor="middle" fontFamily={SERIF} fontWeight={900} fontSize={15} fill="#ffe48c" stroke="none">
+          <rect x={-23} y={-92} width={54} height={78} fill="none" stroke="#f0c040" strokeWidth={2.5} />
+          <text x={4} y={-64} textAnchor="middle" fontFamily={SERIF} fontWeight={900} fontSize={14} fill="#ffe48c" stroke="none">
             MAX
           </text>
-          <text x={4} y={-44} textAnchor="middle" fontFamily={SERIF} fontWeight={900} fontSize={12} fill="#ffe48c" stroke="none">
+          <text x={4} y={-46} textAnchor="middle" fontFamily={SERIF} fontWeight={900} fontSize={9.5} fill="#ffe48c" stroke="none">
             HAVELAAR
           </text>
-          <text x={4} y={-24} textAnchor="middle" fontFamily={SERIF} fontWeight={800} fontSize={11} fill="#fff4d2" stroke="none">
+          <text x={4} y={-26} textAnchor="middle" fontFamily={SERIF} fontWeight={800} fontSize={11} fill="#fff4d2" stroke="none">
             1860
           </text>
         </g>

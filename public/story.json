@@ -104,13 +104,14 @@
       "dateBadge": "JAWA → BELANDA • 1830",
       "note": "Hook: 4 angka yang menjelaskan bagaimana Belanda menjadi kaya dari Jawa",
       "clearHighlights": true,
-      "camera": { "center": [58.0, 18.0], "zoom": 2.35, "move": 1.0, "drift": 0.04 },
+      "camera": { "center": [52.0, 12.0], "zoom": 2.15, "move": 1.0, "drift": 0.04 },
       "highlights": [
-        { "match": ["Dutch East Indies"], "fill": "#d48824", "label": "JAWA", "labelAt": [108.0, -16.0], "t": 0.3 },
-        { "match": ["Netherlands"], "fill": "#1d4482", "flag": "nl_kingdom", "label": "BELANDA", "labelAt": [12.0, 62.0], "t": 0.6, "pulse": true }
+        { "match": ["Java_Island"], "fill": "#e08b22", "label": "JAWA", "labelAt": [108.5, -14.5], "t": 0.25, "pulse": true },
+        { "match": ["Netherlands"], "fill": "#1d4482", "flag": "nl_kingdom", "label": "BELANDA", "labelAt": [10.0, 62.0], "t": 0.6, "pulse": true }
       ],
       "routes": [
-        { "from": [106.8, -6.2], "to": [4.9, 52.3], "via": [38.0, -28.0], "kind": "ship", "sailFlag": "nl_kingdom", "count": 2, "t0": 0.5, "t1": 3.8 }
+        { "from": [106.8, -6.2], "to": [18.4, -36.5], "via": [62.0, -34.0], "kind": "ship", "sailFlag": "nl_kingdom", "count": 1, "t0": 0.3, "t1": 2.4 },
+        { "from": [18.4, -36.5], "to": [4.9, 52.3], "via": [-24.0, 10.0], "kind": "ship", "sailFlag": "nl_kingdom", "count": 2, "t0": 2.2, "t1": 4.6 }
       ],
       "props": [
         { "icon": "coins", "at": [4.9, 52.3], "size": 0.85, "t": 2.8 }
@@ -306,7 +307,7 @@
       "clearHighlights": true,
       "camera": { "center": [109.85, -7.05], "zoom": 36.0, "move": 0.9, "drift": 0.03 },
       "highlights": [
-        { "match": ["Dutch East Indies"], "fill": "#947a56", "t": 0.1 }
+        { "match": ["Java_Island"], "fill": "#9e6b48", "t": 0.1 }
       ],
       "pins": [
         { "at": [108.55, -6.72], "label": "CIREBON", "icon": "skull", "labelSide": "top", "size": 0.82, "t": 0.8 },
@@ -512,7 +513,7 @@
           "x": 0.77,
           "y": 0.78,
           "face": "left",
-          "pose": "think",
+          "pose": "hold",
           "expr": "worried",
           "hold": "moneybag",
           "size": 1.04
