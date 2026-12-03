@@ -1,0 +1,550 @@
+{
+  "title": "Tanam Paksa 1830, Empat Angka di Balik Kekayaan Belanda",
+  "fps": 30,
+  "durationSec": 95.31,
+  "voice": "voice.mp3",
+  "masterAudio": "master_audio.wav",
+  "voiceGain": 1.0,
+  "basemap": "world_1815.geojson",
+  "showCaptions": true,
+  "cast": {
+    "van_den_bosch": {
+      "name": "J. van den Bosch",
+      "costume": {
+        "skin": "#f5cfb4",
+        "coat": "#162642",
+        "vest": "#f4efe0",
+        "sash": "#e88b25",
+        "belt": "#d4a017",
+        "hat": "bicorne",
+        "hatColor": "#151922",
+        "plume": "#ffffff",
+        "hair": "short",
+        "hairColor": "#6e5c4e",
+        "epaulets": true,
+        "collar": "cravat"
+      }
+    },
+    "petani_jawa": {
+      "name": "Petani Jawa",
+      "costume": {
+        "skin": "#bf8556",
+        "coat": "#6b4d32",
+        "vest": "#4a3320",
+        "belt": "#362516",
+        "hat": "caping",
+        "hatColor": "#d6b16b",
+        "hair": "short",
+        "hairColor": "#1a1614"
+      }
+    },
+    "pejabat_kolonial": {
+      "name": "Pejabat Kolonial",
+      "costume": {
+        "skin": "#f5ccb0",
+        "coat": "#334742",
+        "vest": "#e8c468",
+        "sash": "#c99a2e",
+        "belt": "#1e1e1e",
+        "hat": "tophat",
+        "hatColor": "#1b1e24",
+        "collar": "tie"
+      }
+    },
+    "bupati_komisi": {
+      "name": "Pejabat Lokal",
+      "costume": {
+        "skin": "#c99062",
+        "coat": "#5c3620",
+        "vest": "#d49a38",
+        "sash": "#146e3c",
+        "belt": "#e8b838",
+        "hat": "turban",
+        "hatColor": "#3b2416",
+        "plume": "#f0c040",
+        "beard": "moustache",
+        "beardColor": "#1c1614",
+        "collar": "kalung"
+      }
+    },
+    "multatuli": {
+      "name": "Multatuli",
+      "costume": {
+        "skin": "#f2cab0",
+        "coat": "#2e2226",
+        "vest": "#d8ccb8",
+        "belt": "#1a181a",
+        "hat": "none",
+        "hair": "long",
+        "hairColor": "#4f3a2a",
+        "beard": "goatee",
+        "beardColor": "#4f3a2a",
+        "collar": "cravat"
+      }
+    },
+    "warga_belanda": {
+      "name": "Pengusaha Belanda",
+      "costume": {
+        "skin": "#f5cfb4",
+        "coat": "#242c38",
+        "vest": "#9c2228",
+        "belt": "#d4a017",
+        "hat": "tophat",
+        "hatColor": "#161920",
+        "collar": "tie"
+      }
+    }
+  },
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 6.8,
+      "mode": "map",
+      "ambience": "ocean",
+      "dateBadge": "JAWA → BELANDA • 1830",
+      "note": "Hook: 4 angka yang menjelaskan bagaimana Belanda menjadi kaya dari Jawa",
+      "clearHighlights": true,
+      "camera": { "center": [58.0, 18.0], "zoom": 2.35, "move": 1.0, "drift": 0.04 },
+      "highlights": [
+        { "match": ["Dutch East Indies"], "fill": "#d48824", "label": "JAWA", "labelAt": [108.0, -16.0], "t": 0.3 },
+        { "match": ["Netherlands"], "fill": "#1d4482", "flag": "nl_kingdom", "label": "BELANDA", "labelAt": [12.0, 62.0], "t": 0.6, "pulse": true }
+      ],
+      "routes": [
+        { "from": [106.8, -6.2], "to": [4.9, 52.3], "via": [38.0, -28.0], "kind": "ship", "sailFlag": "nl_kingdom", "count": 2, "t0": 0.5, "t1": 3.8 }
+      ],
+      "props": [
+        { "icon": "coins", "at": [4.9, 52.3], "size": 0.85, "t": 2.8 }
+      ],
+      "callout": { "text": "4 ANGKA KEKAYAAN BELANDA", "x": 0.5, "y": 0.25, "t": 0.3 }
+    },
+    {
+      "start": 6.8,
+      "end": 18.8,
+      "mode": "scene",
+      "env": "java_plantation_1830",
+      "ambience": "jungle",
+      "dateBadge": "ANGKA 1 • SEPERLIMA (1/5)",
+      "note": "1830 Van den Bosch umumkan Tanam Paksa: 1/5 tanah desa untuk kopi, tebu, nila",
+      "characters": [
+        {
+          "id": "van_den_bosch",
+          "x": 0.23,
+          "y": 0.78,
+          "face": "right",
+          "pose": "point",
+          "expr": "smug",
+          "hold": "scroll",
+          "size": 1.04,
+          "bubble": { "text": "CUKUP 1/5 TANAH!", "t": 4.2, "style": "badge", "dur": 4.8 }
+        },
+        {
+          "id": "petani_jawa",
+          "x": 0.78,
+          "y": 0.78,
+          "face": "left",
+          "pose": "hold",
+          "expr": "smile",
+          "hold": "sprout",
+          "size": 1.0
+        }
+      ],
+      "props": [
+        { "icon": "pie_fifth", "x": 0.50, "y": 0.57, "size": 1.05, "t": 0.4 },
+        { "icon": "coffee_sack", "x": 0.50, "y": 0.80, "size": 0.92, "t": 6.8 }
+      ],
+      "callout": { "text": "ANGKA 1: SEPERLIMA (1830)", "x": 0.5, "y": 0.27, "t": 0.3 }
+    },
+    {
+      "start": 18.8,
+      "end": 25.0,
+      "mode": "scene",
+      "env": "java_plantation_1830",
+      "ambience": "jungle",
+      "dateBadge": "ATURAN TANAM PAKSA • 66 HARI",
+      "note": "Tak punya tanah: cukup kerja 66 hari setahun. Kedengarannya ringan?",
+      "characters": [
+        {
+          "id": "van_den_bosch",
+          "x": 0.25,
+          "y": 0.78,
+          "face": "right",
+          "pose": "shrug",
+          "expr": "smile",
+          "size": 1.04,
+          "bubble": { "text": "66 HARI / TAHUN", "t": 0.8, "style": "speech", "dur": 3.4 }
+        },
+        {
+          "id": "petani_jawa",
+          "x": 0.76,
+          "y": 0.78,
+          "face": "left",
+          "pose": "think",
+          "expr": "worried",
+          "hold": "pickaxe",
+          "size": 1.02
+        }
+      ],
+      "props": [
+        { "icon": "question", "x": 0.51, "y": 0.65, "size": 0.95, "t": 3.6 }
+      ],
+      "callout": { "text": "KEDENGARANNYA RINGAN?", "x": 0.5, "y": 0.27, "t": 3.5 }
+    },
+    {
+      "start": 25.0,
+      "end": 34.8,
+      "mode": "scene",
+      "env": "java_plantation_1830",
+      "ambience": "wind",
+      "dateBadge": "ANGKA 2 • TAK TERTULIS",
+      "note": "Di lapangan 1/5 membengkak, tanah terbaik diambil, sawah makan terbengkalai",
+      "characters": [
+        {
+          "id": "petani_jawa",
+          "x": 0.26,
+          "y": 0.78,
+          "face": "right",
+          "pose": "sad",
+          "expr": "sad",
+          "hold": "pickaxe",
+          "size": 1.04
+        }
+      ],
+      "props": [
+        { "icon": "coffee_sack", "x": 0.56, "y": 0.78, "size": 1.24, "t": 0.6 },
+        { "icon": "rice", "x": 0.80, "y": 0.78, "size": 1.05, "t": 3.2 },
+        { "icon": "cross", "x": 0.80, "y": 0.60, "size": 0.90, "t": 4.2 }
+      ],
+      "callout": { "text": "DI LAPANGAN: MEMBENGKAK!", "x": 0.5, "y": 0.27, "t": 0.4 }
+    },
+    {
+      "start": 34.8,
+      "end": 43.2,
+      "mode": "scene",
+      "env": "treaty_hall",
+      "ambience": "court",
+      "dateBadge": "CULTUURPROCENTEN • KOMISI",
+      "note": "Pejabat membiarkan karena dapat persentase dari hasil setoran",
+      "characters": [
+        {
+          "id": "pejabat_kolonial",
+          "x": 0.24,
+          "y": 0.78,
+          "face": "right",
+          "pose": "cheer",
+          "expr": "grin",
+          "hold": "moneybag",
+          "size": 1.04,
+          "bubble": { "text": "KOMISI SETORAN!", "t": 1.8, "style": "badge", "dur": 4.8 }
+        },
+        {
+          "id": "bupati_komisi",
+          "x": 0.76,
+          "y": 0.78,
+          "face": "left",
+          "pose": "hold",
+          "expr": "smug",
+          "hold": "moneybag",
+          "size": 1.04
+        }
+      ],
+      "props": [
+        { "icon": "coins", "x": 0.50, "y": 0.77, "size": 1.25, "t": 1.2 }
+      ],
+      "callout": { "text": "SEMAKIN BESAR SETORAN = KOMISI", "x": 0.5, "y": 0.27, "t": 0.4 }
+    },
+    {
+      "start": 43.2,
+      "end": 51.0,
+      "mode": "map",
+      "ambience": "city",
+      "dateBadge": "ANGKA 3 • SEPERTIGA (1/3)",
+      "note": "Keuntungan dari Jawa menyumbang ~1/3 pendapatan negara Belanda",
+      "clearHighlights": true,
+      "camera": { "center": [5.2, 52.0], "zoom": 15.5, "move": 1.0, "drift": 0.04 },
+      "highlights": [
+        { "match": ["Netherlands"], "fill": "#f2c230", "flag": "nl_kingdom", "label": "BELANDA", "labelAt": [5.2, 54.6], "t": 0.3, "pulse": true }
+      ],
+      "props": [
+        { "icon": "pie_third", "at": [1.0, 50.8], "size": 1.15, "t": 0.6 },
+        { "icon": "coins", "at": [9.4, 50.8], "size": 1.10, "t": 1.4 }
+      ],
+      "callout": { "text": "ANGKA 3: ~1/3 PENDAPATAN BELANDA", "x": 0.5, "y": 0.25, "t": 0.35 }
+    },
+    {
+      "start": 51.0,
+      "end": 55.0,
+      "mode": "scene",
+      "env": "dutch_boom_1850",
+      "ambience": "city",
+      "dateBadge": "BELANDA • 1850-AN",
+      "note": "Membantu membayar utang dan membangun negeri mereka",
+      "characters": [
+        {
+          "id": "warga_belanda",
+          "x": 0.26,
+          "y": 0.78,
+          "face": "right",
+          "pose": "cheer",
+          "expr": "grin",
+          "hold": "moneybag",
+          "size": 1.05,
+          "bubble": { "text": "UTANG LUNAS!", "t": 0.4, "style": "badge", "dur": 2.8 }
+        }
+      ],
+      "props": [
+        { "icon": "pie_third", "x": 0.68, "y": 0.76, "size": 1.24, "t": 0.2 }
+      ],
+      "callout": { "text": "MEMBANGUN NEGERI BELANDA", "x": 0.5, "y": 0.27, "t": 0.3 }
+    },
+    {
+      "start": 55.0,
+      "end": 61.5,
+      "mode": "map",
+      "ambience": "wind",
+      "dateBadge": "JAWA • 1840-AN",
+      "note": "Sementara di Jawa 1840-an, kelaparan melanda Cirebon, Demak, Grobogan",
+      "clearHighlights": true,
+      "camera": { "center": [109.85, -7.05], "zoom": 36.0, "move": 0.9, "drift": 0.03 },
+      "highlights": [
+        { "match": ["Dutch East Indies"], "fill": "#947a56", "t": 0.1 }
+      ],
+      "pins": [
+        { "at": [108.55, -6.72], "label": "CIREBON", "icon": "skull", "labelSide": "top", "size": 0.82, "t": 0.8 },
+        { "at": [110.42, -6.74], "label": "DEMAK", "icon": "skull", "labelSide": "top", "size": 0.82, "t": 1.8 },
+        { "at": [111.25, -7.45], "label": "GROBOGAN", "icon": "skull", "labelSide": "bottom", "size": 0.82, "t": 2.6 }
+      ],
+      "callout": { "text": "KELAPARAN JAWA • 1840-AN", "x": 0.5, "y": 0.25, "t": 0.3 }
+    },
+    {
+      "start": 61.5,
+      "end": 68.5,
+      "mode": "scene",
+      "env": "java_famine_1840",
+      "ambience": "wind",
+      "dateBadge": "CIREBON • DEMAK • GROBOGAN",
+      "note": "Petani menanam untuk orang lain, sementara perutnya sendiri kosong",
+      "characters": [
+        {
+          "id": "petani_jawa",
+          "x": 0.26,
+          "y": 0.78,
+          "face": "right",
+          "pose": "sad",
+          "expr": "sad",
+          "size": 1.04,
+          "bubble": { "text": "PERUT KOSONG...", "t": 2.4, "style": "speech", "dur": 3.4 }
+        }
+      ],
+      "props": [
+        { "icon": "empty_bowl", "x": 0.54, "y": 0.79, "size": 1.15, "t": 1.2 },
+        { "icon": "coffee_sack", "x": 0.80, "y": 0.78, "size": 1.18, "t": 0.3 }
+      ],
+      "callout": { "text": "MENANAM UNTUK ORANG LAIN", "x": 0.5, "y": 0.27, "t": 0.3 }
+    },
+    {
+      "start": 68.5,
+      "end": 80.0,
+      "mode": "scene",
+      "env": "multatuli_study",
+      "ambience": "court",
+      "dateBadge": "ANGKA 4 • 1860",
+      "note": "1860 Eduard Douwes Dekker terbitkan Max Havelaar dengan nama pena Multatuli",
+      "characters": [
+        {
+          "id": "multatuli",
+          "x": 0.28,
+          "y": 0.78,
+          "face": "right",
+          "pose": "hold",
+          "expr": "angry",
+          "hold": "book",
+          "size": 1.06,
+          "bubble": { "text": "MULTATULI!", "t": 4.6, "style": "badge", "dur": 4.8 }
+        }
+      ],
+      "props": [
+        { "icon": "max_havelaar", "x": 0.72, "y": 0.78, "size": 1.38, "t": 2.2 }
+      ],
+      "callout": { "text": "ANGKA 4: MAX HAVELAAR (1860)", "x": 0.5, "y": 0.27, "t": 0.4 }
+    },
+    {
+      "start": 80.0,
+      "end": 83.2,
+      "mode": "scene",
+      "env": "dutch_boom_1850",
+      "ambience": "city",
+      "dateBadge": "BELANDA • 1860",
+      "note": "Buku itu mempermalukan negerinya sendiri",
+      "characters": [
+        {
+          "id": "multatuli",
+          "x": 0.24,
+          "y": 0.78,
+          "face": "right",
+          "pose": "point",
+          "expr": "angry",
+          "hold": "book",
+          "size": 1.04
+        },
+        {
+          "id": "warga_belanda",
+          "x": 0.76,
+          "y": 0.78,
+          "face": "left",
+          "pose": "shock",
+          "expr": "jawdrop",
+          "size": 1.04,
+          "bubble": { "text": "TERBONGKAR?!", "t": 0.6, "style": "speech", "dur": 2.4 }
+        }
+      ],
+      "props": [
+        { "icon": "max_havelaar", "x": 0.50, "y": 0.76, "size": 1.02, "t": 0.2 }
+      ],
+      "callout": { "text": "MEMPERMALUKAN NEGERINYA", "x": 0.5, "y": 0.27, "t": 0.25 }
+    },
+    {
+      "start": 83.2,
+      "end": 85.8,
+      "mode": "scene",
+      "env": "treaty_hall",
+      "ambience": "court",
+      "dateBadge": "AKHIR ABAD KE-19",
+      "note": "Perlahan sistem itu dilonggarkan",
+      "characters": [
+        {
+          "id": "pejabat_kolonial",
+          "x": 0.28,
+          "y": 0.78,
+          "face": "right",
+          "pose": "shrug",
+          "expr": "worried",
+          "hold": "scroll",
+          "size": 1.02
+        }
+      ],
+      "props": [
+        { "icon": "treaty", "x": 0.68, "y": 0.77, "size": 1.25, "t": 0.2 },
+        { "icon": "cross", "x": 0.68, "y": 0.60, "size": 0.90, "t": 0.8 }
+      ],
+      "callout": { "text": "SISTEM MULAI DILONGGARKAN", "x": 0.5, "y": 0.27, "t": 0.2 }
+    },
+    {
+      "start": 85.8,
+      "end": 90.0,
+      "mode": "scene",
+      "env": "coffee_harbor_1900",
+      "ambience": "ocean",
+      "dateBadge": "AWAL ABAD KE-20 • KOPI",
+      "note": "Sisa-sisanya terutama kopi bertahan sampai awal abad ke-20",
+      "characters": [
+        {
+          "id": "petani_jawa",
+          "x": 0.24,
+          "y": 0.78,
+          "face": "right",
+          "pose": "sad",
+          "expr": "sad",
+          "hold": "pickaxe",
+          "size": 1.02
+        },
+        {
+          "id": "pejabat_kolonial",
+          "x": 0.78,
+          "y": 0.78,
+          "face": "left",
+          "pose": "hold",
+          "expr": "smug",
+          "hold": "scroll",
+          "size": 1.02
+        }
+      ],
+      "props": [
+        { "icon": "coffee_sack", "x": 0.51, "y": 0.78, "size": 1.24, "t": 0.2 }
+      ],
+      "callout": { "text": "KOPI BERTAHAN HINGGA ABAD KE-20", "x": 0.5, "y": 0.27, "t": 0.3 }
+    },
+    {
+      "start": 90.0,
+      "end": 93.0,
+      "mode": "scene",
+      "env": "dutch_boom_1850",
+      "ambience": "city",
+      "dateBadge": "REFLEKSI SEJARAH",
+      "note": "Kalau seseorang berkata Belanda membangun negerinya dari kerja keras",
+      "characters": [
+        {
+          "id": "warga_belanda",
+          "x": 0.28,
+          "y": 0.78,
+          "face": "right",
+          "pose": "point",
+          "expr": "smug",
+          "hold": "moneybag",
+          "size": 1.04
+        }
+      ],
+      "props": [
+        { "icon": "coins", "x": 0.70, "y": 0.77, "size": 1.28, "t": 0.2 }
+      ],
+      "callout": { "text": "DARI KERJA KERAS?", "x": 0.5, "y": 0.27, "t": 0.2 }
+    },
+    {
+      "start": 93.0,
+      "end": 95.31,
+      "mode": "scene",
+      "env": "coffee_harbor_1900",
+      "ambience": "ocean",
+      "dateBadge": "DENGAN KERINGAT SIAPA?",
+      "note": "Penutup: tanyakan satu hal — dengan keringat siapa?",
+      "characters": [
+        {
+          "id": "petani_jawa",
+          "x": 0.23,
+          "y": 0.78,
+          "face": "right",
+          "pose": "sad",
+          "expr": "sad",
+          "hold": "pickaxe",
+          "size": 1.04
+        },
+        {
+          "id": "warga_belanda",
+          "x": 0.77,
+          "y": 0.78,
+          "face": "left",
+          "pose": "think",
+          "expr": "worried",
+          "hold": "moneybag",
+          "size": 1.04
+        }
+      ],
+      "props": [
+        { "icon": "question", "x": 0.50, "y": 0.64, "size": 1.15, "t": 0.15 }
+      ],
+      "callout": { "text": "DENGAN KERINGAT SIAPA?", "x": 0.5, "y": 0.27, "t": 0.2 }
+    }
+  ],
+  "sfx": [
+    { "t": 0.2, "file": "whoosh.wav", "gain": 0.45 },
+    { "t": 2.8, "file": "coins.wav", "gain": 0.50 },
+    { "t": 7.0, "file": "paper.wav", "gain": 0.50 },
+    { "t": 11.0, "file": "pop.wav", "gain": 0.46 },
+    { "t": 19.0, "file": "paper.wav", "gain": 0.46 },
+    { "t": 22.5, "file": "chime.wav", "gain": 0.48 },
+    { "t": 25.2, "file": "war_drum.wav", "gain": 0.58 },
+    { "t": 29.2, "file": "tear.wav", "gain": 0.52 },
+    { "t": 35.0, "file": "coins.wav", "gain": 0.55 },
+    { "t": 43.4, "file": "chalk.wav", "gain": 0.52 },
+    { "t": 44.6, "file": "coins.wav", "gain": 0.55 },
+    { "t": 51.2, "file": "horn.wav", "gain": 0.50 },
+    { "t": 55.2, "file": "bell.wav", "gain": 0.55 },
+    { "t": 61.7, "file": "gong.wav", "gain": 0.55 },
+    { "t": 68.7, "file": "whoosh.wav", "gain": 0.48 },
+    { "t": 71.0, "file": "paper.wav", "gain": 0.52 },
+    { "t": 80.2, "file": "jawdrop.wav", "gain": 0.52 },
+    { "t": 83.4, "file": "tear.wav", "gain": 0.48 },
+    { "t": 86.0, "file": "waves.wav", "gain": 0.42 },
+    { "t": 90.2, "file": "coins.wav", "gain": 0.48 },
+    { "t": 93.2, "file": "gong.wav", "gain": 0.58 }
+  ]
+}
